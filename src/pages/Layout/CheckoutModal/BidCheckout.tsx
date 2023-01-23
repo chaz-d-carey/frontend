@@ -56,7 +56,6 @@ const CheckoutProcess = ({ onComplete }: { onComplete: () => void }) => {
     waitingForApproval: Status.notStarted,
     purchaseConfirm: Status.notStarted,
   });
-  const [bidBalanceUpdated, setBidBalanceUpdated] = useState(true);
 
   const onSetTransactionStatus = (state: any) => {
     setTransactionStatus((prevState) => ({
@@ -84,7 +83,6 @@ const CheckoutProcess = ({ onComplete }: { onComplete: () => void }) => {
   };
 
   React.useEffect(() => {
-    setBidBalanceUpdated(false);
     startTransactionProcess().then(() => {
       onComplete();
     });
@@ -96,17 +94,6 @@ const CheckoutProcess = ({ onComplete }: { onComplete: () => void }) => {
         <CheckoutProcessItem status={transactionStatus.confirmTransaction} title="Confirm your bid" description="Proceed in your wallet and confirm the bid." />
         <CheckoutProcessItem status={transactionStatus.waitingForApproval} title="Wait for approval" description="Waiting for transaction to be approved." />
         <CheckoutProcessItem status={transactionStatus.purchaseConfirm} title="Your bid is placed!" description="Congrats, you offer successfully placed." />
-        {bidBalanceUpdated && (
-          <div className="flex gap-x-2 p-[10px] rounded-[5px] bg-bg-light border border-gray">
-            <IconInfo color="orange" />
-            <div className="flex flex-col gap-y-[6px] text-head6 font-spaceGrotesk text-white">
-              1.2 ETH added to your balance.
-              <span className="flex text-bodySm text-gray-light">
-                In order to place this bid 1.2 ETH added to your bid balance. You can always view and withdraw your bid balance from your wallet.
-              </span>
-            </div>
-          </div>
-        )}
       </div>
     </div>
   );
@@ -114,9 +101,12 @@ const CheckoutProcess = ({ onComplete }: { onComplete: () => void }) => {
 
 const BidCheckout = ({ show, onClose }: { show: boolean; onClose: any }) => {
   const { selectedNFT } = useAppSelector((state) => state.nftdetails);
+  const { checkoutPrice } = useAppSelector((state) => state.checkout);
 
   const [approved, setApproved] = useState(false);
   const [startTransaction, setStartTransaction] = useState(false);
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const [bidBalanceUpdated, setBidBalanceUpdated] = useState(false);
 
   const onComplete = () => {
     setApproved(true);
@@ -151,9 +141,18 @@ const BidCheckout = ({ show, onClose }: { show: boolean; onClose: any }) => {
   return (
     <Modal className="checkout" title="Place a Bid" show={show} onClose={onClose} footer={<Footer approved={approved} />}>
       <div className="flex flex-col p-5">
-        <CartItem text={"Your Bid"} name={selectedNFT.name} image={selectedNFT.image} price={selectedNFT.price} id={0}></CartItem>
+        <CartItem text={"Your Bid"} name={selectedNFT.name} image={selectedNFT.image} price={+checkoutPrice} id={0}></CartItem>
       </div>
       <div className="flex border-t border-gray">{checkoutProcess}</div>
+      {bidBalanceUpdated && (
+        <div className="flex gap-x-2 p-[10px] m-5 rounded-[5px] bg-bg-light border border-gray">
+          <IconInfo color="orange" />
+          <div className="flex flex-col gap-y-[6px] text-head6 font-spaceGrotesk text-white">
+            1.2 ETH added to your balance.
+            <span className="flex text-bodySm text-gray-light">In order to place this bid 1.2 ETH added to your bid balance. You can always view and withdraw your bid balance from your wallet.</span>
+          </div>
+        </div>
+      )}
     </Modal>
   );
 };
