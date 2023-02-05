@@ -5,7 +5,6 @@ import CartItem from "components/CartItem";
 import Modal from "components/Modal";
 import { IconInfo, IconWarning } from "icons";
 import { useAppSelector } from "store";
-import { formatDisplayedNumber } from "utils";
 import { CheckoutProcess } from "./components/CheckoutProcess";
 import nftdetailsService from "api/nftdetails/nftdetails.service";
 
@@ -33,7 +32,7 @@ const Footer = ({ approved, onClose }: { approved: boolean; onClose: any }) => {
 const MakeOfferCheckout = ({ show, onClose }: { show: boolean; onClose: any }) => {
   const { selectedNFT } = useAppSelector((state) => state.nftdetails);
   const { checkoutPrice, checkoutExpireTime } = useAppSelector((state) => state.checkout);
-  const { address } = useAppSelector((state) => state.wallet);
+  // const { address } = useAppSelector((state) => state.wallet);
   const [approved, setApproved] = useState(false);
   const [startTransaction, setStartTransaction] = useState(false);
   // eslint-disable-next-line @typescript-eslint/no-unused-vars
@@ -41,7 +40,7 @@ const MakeOfferCheckout = ({ show, onClose }: { show: boolean; onClose: any }) =
 
   const onComplete = () => {
     setApproved(true);
-    nftdetailsService.makeOffer({ makerUserId: address, tokenId: selectedNFT.id, price: checkoutPrice, priceType: 0, expireTime: checkoutExpireTime });
+    nftdetailsService.makeOffer({ makerUserId: 16, tokenId: selectedNFT.id, price: checkoutPrice, priceType: 0, expireTime: checkoutExpireTime });
   };
 
   React.useEffect(() => {
@@ -73,7 +72,7 @@ const MakeOfferCheckout = ({ show, onClose }: { show: boolean; onClose: any }) =
   return (
     <Modal className="checkout" title="Make Offer" show={show} onClose={onClose} footer={<Footer approved={approved} onClose={onClose} />}>
       <div className="flex flex-col p-5">
-        <CartItem text={"Your Offer"} name={selectedNFT.name} image={selectedNFT.image} price={formatDisplayedNumber(checkoutPrice)} id={0}></CartItem>
+        <CartItem text={"Your Offer"} name={selectedNFT.name} image={selectedNFT.image} price={checkoutPrice} id={0}></CartItem>
       </div>
       <div className="flex border-t border-gray">{checkoutProcess}</div>
       {bidBalanceUpdated && approved && (
