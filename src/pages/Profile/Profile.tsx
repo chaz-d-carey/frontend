@@ -7,6 +7,8 @@ import { Outlet } from "react-router-dom";
 import Tab from "./components/Tab";
 
 const Profile = () => {
+  const profileUserId = 16;
+
   const [userInfo, setUserInfo] = React.useState<IUserResponse>({ tokens: [], likedTokens: [] } as any);
   const [filter, setFilter] = React.useState([] as any);
   const [socialActiveTab, setSocialActiveTab] = React.useState<any>(null);
@@ -16,7 +18,7 @@ const Profile = () => {
         id: 16,
         includes: [0, 1, 2, 3, 4],
       }),
-      userService.getFilters({ userId: 16 }),
+      userService.getFilters({ userId: profileUserId }),
     ]);
     setUserInfo(response.data);
     setFilter(responseFilter.data.filters ?? []);
