@@ -25,7 +25,6 @@ const Tab = () => {
           initTab={initTab}
           className="secondary"
           onChange={(item) => {
-            console.log(item);
             navigate(item);
           }}
         >
