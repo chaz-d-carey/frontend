@@ -49,7 +49,7 @@ const Artwork = () => {
       </div>
       <div className="flex flex-col gap-6">
         <Label helperText="PNG, GIF, WEBP, MP4 or MP3. Max 100mb.">Upload Your Artwork*</Label>
-        <UploadFile src={watch("artworkUpload") ? watch("artworkUpload")[0] : null} register={register("artworkUpload")} error={errors.artworkUpload?.message} />
+        <UploadFile {...register("artworkUpload")} error={errors.artworkUpload?.message} />
         {watch("artworkUpload") ? watch("artworkUpload")[0].name : "NULL"}
         <InputLabel label={"Artwork Title*"} {...register("artworkTitle")} error={errors.artworkTitle?.message} />
         <InputLabel label={"Description"} placeholder="Tell me your artwork!" containerClassName="lg:h-[140px]" {...register("description")} error={errors.description?.message} />
