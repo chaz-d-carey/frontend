@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { AssetManagerAbi } from "./AssetManagerAbi";
+export type { AssetManagerAbi } from './AssetManagerAbi';
 
-export { AssetManagerAbi__factory } from "./factories/AssetManagerAbi__factory";
+export { AssetManagerAbi__factory } from './factories/AssetManagerAbi__factory';

@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { TransferSelectorAbi } from "./TransferSelectorAbi";
+export type { TransferSelectorAbi } from './TransferSelectorAbi';
 
-export { TransferSelectorAbi__factory } from "./factories/TransferSelectorAbi__factory";
+export { TransferSelectorAbi__factory } from './factories/TransferSelectorAbi__factory';

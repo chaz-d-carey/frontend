@@ -9,75 +9,40 @@
   Fuel-Core version: 0.17.3
 */
 
-import type { BigNumberish, BN, BytesLike, Contract, DecodedValue, FunctionFragment, Interface, InvokeFunction } from "fuels";
+import type {
+  BigNumberish,
+  BN,
+  BytesLike,
+  Contract,
+  DecodedValue,
+  FunctionFragment,
+  Interface,
+  InvokeFunction,
+} from 'fuels';
 
 import type { Option, Enum, Vec } from "./common";
 
-export type IdentityInput = Enum<{ Address: AddressInput; ContractId: ContractIdInput }>;
-export type IdentityOutput = Enum<{ Address: AddressOutput; ContractId: ContractIdOutput }>;
-export type SideInput = Enum<{ Buy: []; Sell: [] }>;
+export type IdentityInput = Enum<{ Address: AddressInput, ContractId: ContractIdInput }>;
+export type IdentityOutput = Enum<{ Address: AddressOutput, ContractId: ContractIdOutput }>;
+export type SideInput = Enum<{ Buy: [], Sell: [] }>;
 export type SideOutput = SideInput;
 
 export type AddressInput = { value: string };
 export type AddressOutput = AddressInput;
 export type ContractIdInput = { value: string };
 export type ContractIdOutput = ContractIdInput;
-export type ExtraParamsInput = { extra_address_param: AddressInput; extra_contract_param: ContractIdInput; extra_u64_param: BigNumberish };
-export type ExtraParamsOutput = { extra_address_param: AddressOutput; extra_contract_param: ContractIdOutput; extra_u64_param: BN };
-export type MakerOrderInputInput = {
-  side: SideInput;
-  maker: AddressInput;
-  collection: ContractIdInput;
-  token_id: BigNumberish;
-  price: BigNumberish;
-  amount: BigNumberish;
-  nonce: BigNumberish;
-  strategy: ContractIdInput;
-  payment_asset: ContractIdInput;
-  expiration_range: BigNumberish;
-  extra_params: ExtraParamsInput;
-};
-export type MakerOrderInputOutput = {
-  side: SideOutput;
-  maker: AddressOutput;
-  collection: ContractIdOutput;
-  token_id: BN;
-  price: BN;
-  amount: BN;
-  nonce: BN;
-  strategy: ContractIdOutput;
-  payment_asset: ContractIdOutput;
-  expiration_range: BN;
-  extra_params: ExtraParamsOutput;
-};
+export type ExtraParamsInput = { extra_address_param: AddressInput, extra_contract_param: ContractIdInput, extra_u64_param: BigNumberish };
+export type ExtraParamsOutput = { extra_address_param: AddressOutput, extra_contract_param: ContractIdOutput, extra_u64_param: BN };
+export type MakerOrderInputInput = { side: SideInput, maker: AddressInput, collection: ContractIdInput, token_id: BigNumberish, price: BigNumberish, amount: BigNumberish, nonce: BigNumberish, strategy: ContractIdInput, payment_asset: ContractIdInput, expiration_range: BigNumberish, extra_params: ExtraParamsInput };
+export type MakerOrderInputOutput = { side: SideOutput, maker: AddressOutput, collection: ContractIdOutput, token_id: BN, price: BN, amount: BN, nonce: BN, strategy: ContractIdOutput, payment_asset: ContractIdOutput, expiration_range: BN, extra_params: ExtraParamsOutput };
 export type OwnershipRenouncedInput = { previous_owner: IdentityInput };
 export type OwnershipRenouncedOutput = { previous_owner: IdentityOutput };
 export type OwnershipSetInput = { new_owner: IdentityInput };
 export type OwnershipSetOutput = { new_owner: IdentityOutput };
-export type OwnershipTransferredInput = { new_owner: IdentityInput; previous_owner: IdentityInput };
-export type OwnershipTransferredOutput = { new_owner: IdentityOutput; previous_owner: IdentityOutput };
-export type TakerOrderInput = {
-  side: SideInput;
-  taker: AddressInput;
-  maker: AddressInput;
-  nonce: BigNumberish;
-  price: BigNumberish;
-  token_id: BigNumberish;
-  collection: ContractIdInput;
-  strategy: ContractIdInput;
-  extra_params: ExtraParamsInput;
-};
-export type TakerOrderOutput = {
-  side: SideOutput;
-  taker: AddressOutput;
-  maker: AddressOutput;
-  nonce: BN;
-  price: BN;
-  token_id: BN;
-  collection: ContractIdOutput;
-  strategy: ContractIdOutput;
-  extra_params: ExtraParamsOutput;
-};
+export type OwnershipTransferredInput = { new_owner: IdentityInput, previous_owner: IdentityInput };
+export type OwnershipTransferredOutput = { new_owner: IdentityOutput, previous_owner: IdentityOutput };
+export type TakerOrderInput = { side: SideInput, taker: AddressInput, maker: AddressInput, nonce: BigNumberish, price: BigNumberish, token_id: BigNumberish, collection: ContractIdInput, strategy: ContractIdInput, extra_params: ExtraParamsInput };
+export type TakerOrderOutput = { side: SideOutput, taker: AddressOutput, maker: AddressOutput, nonce: BN, price: BN, token_id: BN, collection: ContractIdOutput, strategy: ContractIdOutput, extra_params: ExtraParamsOutput };
 
 interface ThunderExchangeAbiInterface extends Interface {
   functions: {
@@ -106,53 +71,53 @@ interface ThunderExchangeAbiInterface extends Interface {
     transfer_ownership: FunctionFragment;
   };
 
-  encodeFunctionData(functionFragment: "bulk_execute_order", values: [Vec<TakerOrderInput>]): Uint8Array;
-  encodeFunctionData(functionFragment: "bulk_place_order", values: [Vec<MakerOrderInputInput>]): Uint8Array;
-  encodeFunctionData(functionFragment: "cancel_all_orders", values: [ContractIdInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "cancel_all_orders_by_side", values: [ContractIdInput, SideInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "cancel_order", values: [ContractIdInput, BigNumberish, SideInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "execute_order", values: [TakerOrderInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "get_asset_manager", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "get_execution_manager", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "get_pool", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "get_protocol_fee_recipient", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "get_royalty_manager", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "get_transfer_selector", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "initialize", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "owner", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "place_order", values: [MakerOrderInputInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "renounce_ownership", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "set_asset_manager", values: [ContractIdInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "set_execution_manager", values: [ContractIdInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "set_pool", values: [ContractIdInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "set_protocol_fee_recipient", values: [IdentityInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "set_royalty_manager", values: [ContractIdInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "set_transfer_selector", values: [ContractIdInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "transfer_ownership", values: [IdentityInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'bulk_execute_order', values: [Vec<TakerOrderInput>]): Uint8Array;
+  encodeFunctionData(functionFragment: 'bulk_place_order', values: [Vec<MakerOrderInputInput>]): Uint8Array;
+  encodeFunctionData(functionFragment: 'cancel_all_orders', values: [ContractIdInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'cancel_all_orders_by_side', values: [ContractIdInput, SideInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'cancel_order', values: [ContractIdInput, BigNumberish, SideInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'execute_order', values: [TakerOrderInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_asset_manager', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_execution_manager', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_pool', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_protocol_fee_recipient', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_royalty_manager', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_transfer_selector', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'initialize', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'owner', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'place_order', values: [MakerOrderInputInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'renounce_ownership', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'set_asset_manager', values: [ContractIdInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'set_execution_manager', values: [ContractIdInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'set_pool', values: [ContractIdInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'set_protocol_fee_recipient', values: [IdentityInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'set_royalty_manager', values: [ContractIdInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'set_transfer_selector', values: [ContractIdInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'transfer_ownership', values: [IdentityInput]): Uint8Array;
 
-  decodeFunctionData(functionFragment: "bulk_execute_order", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "bulk_place_order", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "cancel_all_orders", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "cancel_all_orders_by_side", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "cancel_order", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "execute_order", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "get_asset_manager", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "get_execution_manager", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "get_pool", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "get_protocol_fee_recipient", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "get_royalty_manager", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "get_transfer_selector", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "initialize", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "owner", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "place_order", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "renounce_ownership", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "set_asset_manager", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "set_execution_manager", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "set_pool", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "set_protocol_fee_recipient", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "set_royalty_manager", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "set_transfer_selector", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "transfer_ownership", data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'bulk_execute_order', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'bulk_place_order', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'cancel_all_orders', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'cancel_all_orders_by_side', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'cancel_order', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'execute_order', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_asset_manager', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_execution_manager', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_pool', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_protocol_fee_recipient', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_royalty_manager', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_transfer_selector', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'initialize', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'owner', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'place_order', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'renounce_ownership', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'set_asset_manager', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'set_execution_manager', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'set_pool', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'set_protocol_fee_recipient', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'set_royalty_manager', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'set_transfer_selector', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'transfer_ownership', data: BytesLike): DecodedValue;
 }
 
 export class ThunderExchangeAbi extends Contract {

@@ -45,7 +45,9 @@
           "typeArguments": null
         }
       ],
-      "typeParameters": [5]
+      "typeParameters": [
+        5
+      ]
     },
     {
       "typeId": 4,

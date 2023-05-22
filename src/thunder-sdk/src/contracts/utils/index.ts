@@ -1,1 +1,1 @@
-export * from "./seedWallet";
+export * from './seedWallet';

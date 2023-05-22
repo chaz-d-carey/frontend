@@ -14,460 +14,488 @@ import type { Provider, Account, AbstractAddress } from "fuels";
 import type { AssetManagerAbi, AssetManagerAbiInterface } from "../AssetManagerAbi";
 
 const _abi = {
-  types: [
+  "types": [
     {
-      typeId: 0,
-      type: "()",
-      components: [],
-      typeParameters: null,
+      "typeId": 0,
+      "type": "()",
+      "components": [],
+      "typeParameters": null
     },
     {
-      typeId: 1,
-      type: "b256",
-      components: null,
-      typeParameters: null,
+      "typeId": 1,
+      "type": "b256",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 2,
-      type: "bool",
-      components: null,
-      typeParameters: null,
+      "typeId": 2,
+      "type": "bool",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 3,
-      type: "enum Identity",
-      components: [
+      "typeId": 3,
+      "type": "enum Identity",
+      "components": [
         {
-          name: "Address",
-          type: 12,
-          typeArguments: null,
+          "name": "Address",
+          "type": 12,
+          "typeArguments": null
         },
         {
-          name: "ContractId",
-          type: 13,
-          typeArguments: null,
-        },
+          "name": "ContractId",
+          "type": 13,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 4,
-      type: "enum Option",
-      components: [
+      "typeId": 4,
+      "type": "enum Option",
+      "components": [
         {
-          name: "None",
-          type: 0,
-          typeArguments: null,
+          "name": "None",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "Some",
-          type: 5,
-          typeArguments: null,
-        },
+          "name": "Some",
+          "type": 5,
+          "typeArguments": null
+        }
       ],
-      typeParameters: [5],
+      "typeParameters": [
+        5
+      ]
     },
     {
-      typeId: 5,
-      type: "generic T",
-      components: null,
-      typeParameters: null,
+      "typeId": 5,
+      "type": "generic T",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 6,
-      type: "str[19]",
-      components: null,
-      typeParameters: null,
+      "typeId": 6,
+      "type": "str[19]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 7,
-      type: "str[20]",
-      components: null,
-      typeParameters: null,
+      "typeId": 7,
+      "type": "str[20]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 8,
-      type: "str[22]",
-      components: null,
-      typeParameters: null,
+      "typeId": 8,
+      "type": "str[22]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 9,
-      type: "str[24]",
-      components: null,
-      typeParameters: null,
+      "typeId": 9,
+      "type": "str[24]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 10,
-      type: "str[25]",
-      components: null,
-      typeParameters: null,
+      "typeId": 10,
+      "type": "str[25]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 11,
-      type: "str[8]",
-      components: null,
-      typeParameters: null,
+      "typeId": 11,
+      "type": "str[8]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 12,
-      type: "struct Address",
-      components: [
+      "typeId": 12,
+      "type": "struct Address",
+      "components": [
         {
-          name: "value",
-          type: 1,
-          typeArguments: null,
-        },
+          "name": "value",
+          "type": 1,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 13,
-      type: "struct ContractId",
-      components: [
+      "typeId": 13,
+      "type": "struct ContractId",
+      "components": [
         {
-          name: "value",
-          type: 1,
-          typeArguments: null,
-        },
+          "name": "value",
+          "type": 1,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 14,
-      type: "struct OwnershipRenounced",
-      components: [
+      "typeId": 14,
+      "type": "struct OwnershipRenounced",
+      "components": [
         {
-          name: "previous_owner",
-          type: 3,
-          typeArguments: null,
-        },
+          "name": "previous_owner",
+          "type": 3,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 15,
-      type: "struct OwnershipSet",
-      components: [
+      "typeId": 15,
+      "type": "struct OwnershipSet",
+      "components": [
         {
-          name: "new_owner",
-          type: 3,
-          typeArguments: null,
-        },
+          "name": "new_owner",
+          "type": 3,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 16,
-      type: "struct OwnershipTransferred",
-      components: [
+      "typeId": 16,
+      "type": "struct OwnershipTransferred",
+      "components": [
         {
-          name: "new_owner",
-          type: 3,
-          typeArguments: null,
+          "name": "new_owner",
+          "type": 3,
+          "typeArguments": null
         },
         {
-          name: "previous_owner",
-          type: 3,
-          typeArguments: null,
-        },
+          "name": "previous_owner",
+          "type": 3,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 17,
-      type: "u64",
-      components: null,
-      typeParameters: null,
-    },
+      "typeId": 17,
+      "type": "u64",
+      "components": null,
+      "typeParameters": null
+    }
   ],
-  functions: [
+  "functions": [
     {
-      inputs: [
+      "inputs": [
         {
-          name: "asset",
-          type: 13,
-          typeArguments: null,
-        },
+          "name": "asset",
+          "type": 13,
+          "typeArguments": null
+        }
       ],
-      name: "add_asset",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "add_asset",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [],
-      name: "get_count_supported_assets",
-      output: {
-        name: "",
-        type: 17,
-        typeArguments: null,
+      "inputs": [],
+      "name": "get_count_supported_assets",
+      "output": {
+        "name": "",
+        "type": 17,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "index",
-          type: 17,
-          typeArguments: null,
-        },
+          "name": "index",
+          "type": 17,
+          "typeArguments": null
+        }
       ],
-      name: "get_supported_asset",
-      output: {
-        name: "",
-        type: 4,
-        typeArguments: [
+      "name": "get_supported_asset",
+      "output": {
+        "name": "",
+        "type": 4,
+        "typeArguments": [
           {
-            name: "",
-            type: 13,
-            typeArguments: null,
-          },
-        ],
+            "name": "",
+            "type": 13,
+            "typeArguments": null
+          }
+        ]
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [],
-      name: "initialize",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "inputs": [],
+      "name": "initialize",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "asset",
-          type: 13,
-          typeArguments: null,
-        },
+          "name": "asset",
+          "type": 13,
+          "typeArguments": null
+        }
       ],
-      name: "is_asset_supported",
-      output: {
-        name: "",
-        type: 2,
-        typeArguments: null,
+      "name": "is_asset_supported",
+      "output": {
+        "name": "",
+        "type": 2,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [],
-      name: "owner",
-      output: {
-        name: "",
-        type: 4,
-        typeArguments: [
+      "inputs": [],
+      "name": "owner",
+      "output": {
+        "name": "",
+        "type": 4,
+        "typeArguments": [
           {
-            name: "",
-            type: 3,
-            typeArguments: null,
-          },
-        ],
+            "name": "",
+            "type": 3,
+            "typeArguments": null
+          }
+        ]
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "asset",
-          type: 13,
-          typeArguments: null,
-        },
+          "name": "asset",
+          "type": 13,
+          "typeArguments": null
+        }
       ],
-      name: "remove_asset",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "remove_asset",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [],
-      name: "renounce_ownership",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "inputs": [],
+      "name": "renounce_ownership",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "new_owner",
-          type: 3,
-          typeArguments: null,
-        },
+          "name": "new_owner",
+          "type": 3,
+          "typeArguments": null
+        }
       ],
-      name: "transfer_ownership",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "transfer_ownership",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
-    },
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
+    }
   ],
-  loggedTypes: [
+  "loggedTypes": [
     {
-      logId: 0,
-      loggedType: {
-        name: "",
-        type: 11,
-        typeArguments: null,
-      },
+      "logId": 0,
+      "loggedType": {
+        "name": "",
+        "type": 11,
+        "typeArguments": null
+      }
     },
     {
-      logId: 1,
-      loggedType: {
-        name: "",
-        type: 9,
-        typeArguments: null,
-      },
+      "logId": 1,
+      "loggedType": {
+        "name": "",
+        "type": 9,
+        "typeArguments": null
+      }
     },
     {
-      logId: 2,
-      loggedType: {
-        name: "",
-        type: 8,
-        typeArguments: null,
-      },
+      "logId": 2,
+      "loggedType": {
+        "name": "",
+        "type": 8,
+        "typeArguments": null
+      }
     },
     {
-      logId: 3,
-      loggedType: {
-        name: "",
-        type: 10,
-        typeArguments: null,
-      },
+      "logId": 3,
+      "loggedType": {
+        "name": "",
+        "type": 10,
+        "typeArguments": null
+      }
     },
     {
-      logId: 4,
-      loggedType: {
-        name: "",
-        type: 6,
-        typeArguments: null,
-      },
+      "logId": 4,
+      "loggedType": {
+        "name": "",
+        "type": 6,
+        "typeArguments": null
+      }
     },
     {
-      logId: 5,
-      loggedType: {
-        name: "",
-        type: 15,
-        typeArguments: [],
-      },
+      "logId": 5,
+      "loggedType": {
+        "name": "",
+        "type": 15,
+        "typeArguments": []
+      }
     },
     {
-      logId: 6,
-      loggedType: {
-        name: "",
-        type: 11,
-        typeArguments: null,
-      },
+      "logId": 6,
+      "loggedType": {
+        "name": "",
+        "type": 11,
+        "typeArguments": null
+      }
     },
     {
-      logId: 7,
-      loggedType: {
-        name: "",
-        type: 7,
-        typeArguments: null,
-      },
+      "logId": 7,
+      "loggedType": {
+        "name": "",
+        "type": 7,
+        "typeArguments": null
+      }
     },
     {
-      logId: 8,
-      loggedType: {
-        name: "",
-        type: 11,
-        typeArguments: null,
-      },
+      "logId": 8,
+      "loggedType": {
+        "name": "",
+        "type": 11,
+        "typeArguments": null
+      }
     },
     {
-      logId: 9,
-      loggedType: {
-        name: "",
-        type: 14,
-        typeArguments: [],
-      },
+      "logId": 9,
+      "loggedType": {
+        "name": "",
+        "type": 14,
+        "typeArguments": []
+      }
     },
     {
-      logId: 10,
-      loggedType: {
-        name: "",
-        type: 11,
-        typeArguments: null,
-      },
+      "logId": 10,
+      "loggedType": {
+        "name": "",
+        "type": 11,
+        "typeArguments": null
+      }
     },
     {
-      logId: 11,
-      loggedType: {
-        name: "",
-        type: 16,
-        typeArguments: [],
-      },
-    },
+      "logId": 11,
+      "loggedType": {
+        "name": "",
+        "type": 16,
+        "typeArguments": []
+      }
+    }
   ],
-  messagesTypes: [],
-  configurables: [],
-};
+  "messagesTypes": [],
+  "configurables": []
+}
 
 export class AssetManagerAbi__factory {
-  static readonly abi = _abi;
+  static readonly abi = _abi
   static createInterface(): AssetManagerAbiInterface {
-    return new Interface(_abi) as unknown as AssetManagerAbiInterface;
+    return new Interface(_abi) as unknown as AssetManagerAbiInterface
   }
-  static connect(id: string | AbstractAddress, accountOrProvider: Account | Provider): AssetManagerAbi {
-    return new Contract(id, _abi, accountOrProvider) as unknown as AssetManagerAbi;
+  static connect(
+    id: string | AbstractAddress,
+    accountOrProvider: Account | Provider
+  ): AssetManagerAbi {
+    return new Contract(id, _abi, accountOrProvider) as unknown as AssetManagerAbi
   }
 }

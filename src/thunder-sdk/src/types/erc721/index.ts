@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { NFTAbi } from "./NFTAbi";
+export type { NFTAbi } from './NFTAbi';
 
-export { NFTAbi__factory } from "./factories/NFTAbi__factory";
+export { NFTAbi__factory } from './factories/NFTAbi__factory';
