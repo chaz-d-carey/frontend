@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { RoyaltyManagerAbi } from "./RoyaltyManagerAbi";
+export type { RoyaltyManagerAbi } from './RoyaltyManagerAbi';
 
-export { RoyaltyManagerAbi__factory } from "./factories/RoyaltyManagerAbi__factory";
+export { RoyaltyManagerAbi__factory } from './factories/RoyaltyManagerAbi__factory';

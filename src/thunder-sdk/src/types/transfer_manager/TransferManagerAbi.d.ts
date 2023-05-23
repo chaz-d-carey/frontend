@@ -9,12 +9,21 @@
   Fuel-Core version: 0.17.3
 */
 
-import type { BigNumberish, BN, BytesLike, Contract, DecodedValue, FunctionFragment, Interface, InvokeFunction } from "fuels";
+import type {
+  BigNumberish,
+  BN,
+  BytesLike,
+  Contract,
+  DecodedValue,
+  FunctionFragment,
+  Interface,
+  InvokeFunction,
+} from 'fuels';
 
 import type { Enum } from "./common";
 
-export type IdentityInput = Enum<{ Address: AddressInput; ContractId: ContractIdInput }>;
-export type IdentityOutput = Enum<{ Address: AddressOutput; ContractId: ContractIdOutput }>;
+export type IdentityInput = Enum<{ Address: AddressInput, ContractId: ContractIdInput }>;
+export type IdentityOutput = Enum<{ Address: AddressOutput, ContractId: ContractIdOutput }>;
 
 export type AddressInput = { value: string };
 export type AddressOutput = AddressInput;
@@ -28,13 +37,13 @@ interface TransferManagerAbiInterface extends Interface {
     transfer_nft: FunctionFragment;
   };
 
-  encodeFunctionData(functionFragment: "get_exchange", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "initialize", values: [ContractIdInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "transfer_nft", values: [ContractIdInput, IdentityInput, IdentityInput, BigNumberish, BigNumberish]): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_exchange', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'initialize', values: [ContractIdInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'transfer_nft', values: [ContractIdInput, IdentityInput, IdentityInput, BigNumberish, BigNumberish]): Uint8Array;
 
-  decodeFunctionData(functionFragment: "get_exchange", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "initialize", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "transfer_nft", data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_exchange', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'initialize', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'transfer_nft', data: BytesLike): DecodedValue;
 }
 
 export class TransferManagerAbi extends Contract {

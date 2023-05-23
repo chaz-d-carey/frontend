@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { ExecutionManagerAbi } from "./ExecutionManagerAbi";
+export type { ExecutionManagerAbi } from './ExecutionManagerAbi';
 
-export { ExecutionManagerAbi__factory } from "./factories/ExecutionManagerAbi__factory";
+export { ExecutionManagerAbi__factory } from './factories/ExecutionManagerAbi__factory';

@@ -14,186 +14,196 @@ import type { Provider, Account, AbstractAddress } from "fuels";
 import type { TransferManagerAbi, TransferManagerAbiInterface } from "../TransferManagerAbi";
 
 const _abi = {
-  types: [
+  "types": [
     {
-      typeId: 0,
-      type: "()",
-      components: [],
-      typeParameters: null,
+      "typeId": 0,
+      "type": "()",
+      "components": [],
+      "typeParameters": null
     },
     {
-      typeId: 1,
-      type: "b256",
-      components: null,
-      typeParameters: null,
+      "typeId": 1,
+      "type": "b256",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 2,
-      type: "enum Identity",
-      components: [
+      "typeId": 2,
+      "type": "enum Identity",
+      "components": [
         {
-          name: "Address",
-          type: 5,
-          typeArguments: null,
+          "name": "Address",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "ContractId",
-          type: 6,
-          typeArguments: null,
-        },
+          "name": "ContractId",
+          "type": 6,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 3,
-      type: "str[21]",
-      components: null,
-      typeParameters: null,
+      "typeId": 3,
+      "type": "str[21]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 4,
-      type: "str[36]",
-      components: null,
-      typeParameters: null,
+      "typeId": 4,
+      "type": "str[36]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 5,
-      type: "struct Address",
-      components: [
+      "typeId": 5,
+      "type": "struct Address",
+      "components": [
         {
-          name: "value",
-          type: 1,
-          typeArguments: null,
-        },
+          "name": "value",
+          "type": 1,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 6,
-      type: "struct ContractId",
-      components: [
+      "typeId": 6,
+      "type": "struct ContractId",
+      "components": [
         {
-          name: "value",
-          type: 1,
-          typeArguments: null,
-        },
+          "name": "value",
+          "type": 1,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 7,
-      type: "u64",
-      components: null,
-      typeParameters: null,
-    },
+      "typeId": 7,
+      "type": "u64",
+      "components": null,
+      "typeParameters": null
+    }
   ],
-  functions: [
+  "functions": [
     {
-      inputs: [],
-      name: "get_exchange",
-      output: {
-        name: "",
-        type: 6,
-        typeArguments: null,
+      "inputs": [],
+      "name": "get_exchange",
+      "output": {
+        "name": "",
+        "type": 6,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "exchange_contract",
-          type: 6,
-          typeArguments: null,
-        },
+          "name": "exchange_contract",
+          "type": 6,
+          "typeArguments": null
+        }
       ],
-      name: "initialize",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "initialize",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "collection",
-          type: 6,
-          typeArguments: null,
+          "name": "collection",
+          "type": 6,
+          "typeArguments": null
         },
         {
-          name: "from",
-          type: 2,
-          typeArguments: null,
+          "name": "from",
+          "type": 2,
+          "typeArguments": null
         },
         {
-          name: "to",
-          type: 2,
-          typeArguments: null,
+          "name": "to",
+          "type": 2,
+          "typeArguments": null
         },
         {
-          name: "token_id",
-          type: 7,
-          typeArguments: null,
+          "name": "token_id",
+          "type": 7,
+          "typeArguments": null
         },
         {
-          name: "amount",
-          type: 7,
-          typeArguments: null,
-        },
+          "name": "amount",
+          "type": 7,
+          "typeArguments": null
+        }
       ],
-      name: "transfer_nft",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "transfer_nft",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
-    },
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
+    }
   ],
-  loggedTypes: [
+  "loggedTypes": [
     {
-      logId: 0,
-      loggedType: {
-        name: "",
-        type: 3,
-        typeArguments: null,
-      },
+      "logId": 0,
+      "loggedType": {
+        "name": "",
+        "type": 3,
+        "typeArguments": null
+      }
     },
     {
-      logId: 1,
-      loggedType: {
-        name: "",
-        type: 4,
-        typeArguments: null,
-      },
-    },
+      "logId": 1,
+      "loggedType": {
+        "name": "",
+        "type": 4,
+        "typeArguments": null
+      }
+    }
   ],
-  messagesTypes: [],
-  configurables: [],
-};
+  "messagesTypes": [],
+  "configurables": []
+}
 
 export class TransferManagerAbi__factory {
-  static readonly abi = _abi;
+  static readonly abi = _abi
   static createInterface(): TransferManagerAbiInterface {
-    return new Interface(_abi) as unknown as TransferManagerAbiInterface;
+    return new Interface(_abi) as unknown as TransferManagerAbiInterface
   }
-  static connect(id: string | AbstractAddress, accountOrProvider: Account | Provider): TransferManagerAbi {
-    return new Contract(id, _abi, accountOrProvider) as unknown as TransferManagerAbi;
+  static connect(
+    id: string | AbstractAddress,
+    accountOrProvider: Account | Provider
+  ): TransferManagerAbi {
+    return new Contract(id, _abi, accountOrProvider) as unknown as TransferManagerAbi
   }
 }

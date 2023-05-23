@@ -1,1 +1,1 @@
-export * as AssetManagerType from "./asset_manager";
+export * as AssetManagerType from "./asset_manager"

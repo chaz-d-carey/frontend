@@ -14,774 +14,809 @@ import type { Provider, Account, AbstractAddress } from "fuels";
 import type { NFTAbi, NFTAbiInterface } from "../NFTAbi";
 
 const _abi = {
-  types: [
+  "types": [
     {
-      typeId: 0,
-      type: "()",
-      components: [],
-      typeParameters: null,
+      "typeId": 0,
+      "type": "()",
+      "components": [],
+      "typeParameters": null
     },
     {
-      typeId: 1,
-      type: "(_, _)",
-      components: [
+      "typeId": 1,
+      "type": "(_, _)",
+      "components": [
         {
-          name: "__tuple_element",
-          type: 10,
-          typeArguments: null,
+          "name": "__tuple_element",
+          "type": 10,
+          "typeArguments": null
         },
         {
-          name: "__tuple_element",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "__tuple_element",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 2,
-      type: "b256",
-      components: null,
-      typeParameters: null,
+      "typeId": 2,
+      "type": "b256",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 3,
-      type: "bool",
-      components: null,
-      typeParameters: null,
+      "typeId": 3,
+      "type": "bool",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 4,
-      type: "enum AccessError",
-      components: [
+      "typeId": 4,
+      "type": "enum AccessError",
+      "components": [
         {
-          name: "SenderCannotSetAccessControl",
-          type: 0,
-          typeArguments: null,
+          "name": "SenderCannotSetAccessControl",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "SenderNotAdmin",
-          type: 0,
-          typeArguments: null,
+          "name": "SenderNotAdmin",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "SenderNotOwner",
-          type: 0,
-          typeArguments: null,
+          "name": "SenderNotOwner",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "SenderNotOwnerOrApproved",
-          type: 0,
-          typeArguments: null,
-        },
+          "name": "SenderNotOwnerOrApproved",
+          "type": 0,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 5,
-      type: "enum Identity",
-      components: [
+      "typeId": 5,
+      "type": "enum Identity",
+      "components": [
         {
-          name: "Address",
-          type: 12,
-          typeArguments: null,
+          "name": "Address",
+          "type": 12,
+          "typeArguments": null
         },
         {
-          name: "ContractId",
-          type: 14,
-          typeArguments: null,
-        },
+          "name": "ContractId",
+          "type": 14,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 6,
-      type: "enum InputError",
-      components: [
+      "typeId": 6,
+      "type": "enum InputError",
+      "components": [
         {
-          name: "AdminDoesNotExist",
-          type: 0,
-          typeArguments: null,
+          "name": "AdminDoesNotExist",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "ApprovedDoesNotExist",
-          type: 0,
-          typeArguments: null,
+          "name": "ApprovedDoesNotExist",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "NotEnoughTokensToMint",
-          type: 0,
-          typeArguments: null,
+          "name": "NotEnoughTokensToMint",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "OwnerDoesNotExist",
-          type: 0,
-          typeArguments: null,
+          "name": "OwnerDoesNotExist",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "TokenDoesNotExist",
-          type: 0,
-          typeArguments: null,
+          "name": "TokenDoesNotExist",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "TokenSupplyCannotBeZero",
-          type: 0,
-          typeArguments: null,
-        },
+          "name": "TokenSupplyCannotBeZero",
+          "type": 0,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 7,
-      type: "enum Option",
-      components: [
+      "typeId": 7,
+      "type": "enum Option",
+      "components": [
         {
-          name: "None",
-          type: 0,
-          typeArguments: null,
+          "name": "None",
+          "type": 0,
+          "typeArguments": null
         },
         {
-          name: "Some",
-          type: 8,
-          typeArguments: null,
-        },
+          "name": "Some",
+          "type": 8,
+          "typeArguments": null
+        }
       ],
-      typeParameters: [8],
+      "typeParameters": [
+        8
+      ]
     },
     {
-      typeId: 8,
-      type: "generic T",
-      components: null,
-      typeParameters: null,
+      "typeId": 8,
+      "type": "generic T",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 9,
-      type: "str[19]",
-      components: null,
-      typeParameters: null,
+      "typeId": 9,
+      "type": "str[19]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 10,
-      type: "str[46]",
-      components: null,
-      typeParameters: null,
+      "typeId": 10,
+      "type": "str[46]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 11,
-      type: "str[7]",
-      components: null,
-      typeParameters: null,
+      "typeId": 11,
+      "type": "str[7]",
+      "components": null,
+      "typeParameters": null
     },
     {
-      typeId: 12,
-      type: "struct Address",
-      components: [
+      "typeId": 12,
+      "type": "struct Address",
+      "components": [
         {
-          name: "value",
-          type: 2,
-          typeArguments: null,
-        },
+          "name": "value",
+          "type": 2,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 13,
-      type: "struct ApprovalEvent",
-      components: [
+      "typeId": 13,
+      "type": "struct ApprovalEvent",
+      "components": [
         {
-          name: "approved",
-          type: 7,
-          typeArguments: [
+          "name": "approved",
+          "type": 7,
+          "typeArguments": [
             {
-              name: "",
-              type: 5,
-              typeArguments: null,
-            },
-          ],
+              "name": "",
+              "type": 5,
+              "typeArguments": null
+            }
+          ]
         },
         {
-          name: "owner",
-          type: 5,
-          typeArguments: null,
+          "name": "owner",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "token_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "token_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 14,
-      type: "struct ContractId",
-      components: [
+      "typeId": 14,
+      "type": "struct ContractId",
+      "components": [
         {
-          name: "value",
-          type: 2,
-          typeArguments: null,
-        },
+          "name": "value",
+          "type": 2,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 15,
-      type: "struct MintEvent",
-      components: [
+      "typeId": 15,
+      "type": "struct MintEvent",
+      "components": [
         {
-          name: "owner",
-          type: 5,
-          typeArguments: null,
+          "name": "owner",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "token_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "token_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 16,
-      type: "struct OperatorEvent",
-      components: [
+      "typeId": 16,
+      "type": "struct OperatorEvent",
+      "components": [
         {
-          name: "approved",
-          type: 3,
-          typeArguments: null,
+          "name": "approved",
+          "type": 3,
+          "typeArguments": null
         },
         {
-          name: "operator",
-          type: 5,
-          typeArguments: null,
+          "name": "operator",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "owner",
-          type: 5,
-          typeArguments: null,
-        },
+          "name": "owner",
+          "type": 5,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 17,
-      type: "struct OwnershipSet",
-      components: [
+      "typeId": 17,
+      "type": "struct OwnershipSet",
+      "components": [
         {
-          name: "new_owner",
-          type: 5,
-          typeArguments: null,
-        },
+          "name": "new_owner",
+          "type": 5,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 18,
-      type: "struct TokenMetaData",
-      components: [
+      "typeId": 18,
+      "type": "struct TokenMetaData",
+      "components": [
         {
-          name: "name",
-          type: 11,
-          typeArguments: null,
+          "name": "name",
+          "type": 11,
+          "typeArguments": null
         },
         {
-          name: "symbol",
-          type: 11,
-          typeArguments: null,
+          "name": "symbol",
+          "type": 11,
+          "typeArguments": null
         },
         {
-          name: "token_uri",
-          type: 1,
-          typeArguments: null,
-        },
+          "name": "token_uri",
+          "type": 1,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 19,
-      type: "struct TransferEvent",
-      components: [
+      "typeId": 19,
+      "type": "struct TransferEvent",
+      "components": [
         {
-          name: "from",
-          type: 5,
-          typeArguments: null,
+          "name": "from",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "sender",
-          type: 5,
-          typeArguments: null,
+          "name": "sender",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "to",
-          type: 5,
-          typeArguments: null,
+          "name": "to",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "token_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "token_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      typeParameters: null,
+      "typeParameters": null
     },
     {
-      typeId: 20,
-      type: "u64",
-      components: null,
-      typeParameters: null,
-    },
+      "typeId": 20,
+      "type": "u64",
+      "components": null,
+      "typeParameters": null
+    }
   ],
-  functions: [
+  "functions": [
     {
-      inputs: [
+      "inputs": [
         {
-          name: "to",
-          type: 7,
-          typeArguments: [
+          "name": "to",
+          "type": 7,
+          "typeArguments": [
             {
-              name: "",
-              type: 5,
-              typeArguments: null,
-            },
-          ],
+              "name": "",
+              "type": 5,
+              "typeArguments": null
+            }
+          ]
         },
         {
-          name: "token_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "token_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      name: "approve",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "approve",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "token_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "token_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      name: "approved",
-      output: {
-        name: "",
-        type: 7,
-        typeArguments: [
+      "name": "approved",
+      "output": {
+        "name": "",
+        "type": 7,
+        "typeArguments": [
           {
-            name: "",
-            type: 5,
-            typeArguments: null,
-          },
-        ],
+            "name": "",
+            "type": 5,
+            "typeArguments": null
+          }
+        ]
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "user",
-          type: 5,
-          typeArguments: null,
-        },
+          "name": "user",
+          "type": 5,
+          "typeArguments": null
+        }
       ],
-      name: "balance_of",
-      output: {
-        name: "",
-        type: 20,
-        typeArguments: null,
+      "name": "balance_of",
+      "output": {
+        "name": "",
+        "type": 20,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "max_supply",
-          type: 20,
-          typeArguments: null,
+          "name": "max_supply",
+          "type": 20,
+          "typeArguments": null
         },
         {
-          name: "transfer_manager",
-          type: 14,
-          typeArguments: null,
-        },
+          "name": "transfer_manager",
+          "type": 14,
+          "typeArguments": null
+        }
       ],
-      name: "initialize",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "initialize",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "operator",
-          type: 5,
-          typeArguments: null,
+          "name": "operator",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "user",
-          type: 5,
-          typeArguments: null,
-        },
+          "name": "user",
+          "type": 5,
+          "typeArguments": null
+        }
       ],
-      name: "is_approved_for_all",
-      output: {
-        name: "",
-        type: 3,
-        typeArguments: null,
+      "name": "is_approved_for_all",
+      "output": {
+        "name": "",
+        "type": 3,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [],
-      name: "max_supply",
-      output: {
-        name: "",
-        type: 20,
-        typeArguments: null,
+      "inputs": [],
+      "name": "max_supply",
+      "output": {
+        "name": "",
+        "type": 20,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "token_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "token_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      name: "metadata",
-      output: {
-        name: "",
-        type: 18,
-        typeArguments: null,
+      "name": "metadata",
+      "output": {
+        "name": "",
+        "type": 18,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "amount",
-          type: 20,
-          typeArguments: null,
+          "name": "amount",
+          "type": 20,
+          "typeArguments": null
         },
         {
-          name: "to",
-          type: 5,
-          typeArguments: null,
-        },
+          "name": "to",
+          "type": 5,
+          "typeArguments": null
+        }
       ],
-      name: "mint",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "mint",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [],
-      name: "owner",
-      output: {
-        name: "",
-        type: 7,
-        typeArguments: [
+      "inputs": [],
+      "name": "owner",
+      "output": {
+        "name": "",
+        "type": 7,
+        "typeArguments": [
           {
-            name: "",
-            type: 5,
-            typeArguments: null,
-          },
-        ],
+            "name": "",
+            "type": 5,
+            "typeArguments": null
+          }
+        ]
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "token_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "token_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      name: "owner_of",
-      output: {
-        name: "",
-        type: 7,
-        typeArguments: [
+      "name": "owner_of",
+      "output": {
+        "name": "",
+        "type": 7,
+        "typeArguments": [
           {
-            name: "",
-            type: 5,
-            typeArguments: null,
-          },
-        ],
+            "name": "",
+            "type": 5,
+            "typeArguments": null
+          }
+        ]
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "approve",
-          type: 3,
-          typeArguments: null,
+          "name": "approve",
+          "type": 3,
+          "typeArguments": null
         },
         {
-          name: "operator",
-          type: 5,
-          typeArguments: null,
-        },
+          "name": "operator",
+          "type": 5,
+          "typeArguments": null
+        }
       ],
-      name: "set_approval_for_all",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "set_approval_for_all",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["write"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "write"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "interface_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "interface_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      name: "supports_interface",
-      output: {
-        name: "",
-        type: 3,
-        typeArguments: null,
+      "name": "supports_interface",
+      "output": {
+        "name": "",
+        "type": 3,
+        "typeArguments": null
       },
-      attributes: null,
+      "attributes": null
     },
     {
-      inputs: [],
-      name: "total_supply",
-      output: {
-        name: "",
-        type: 20,
-        typeArguments: null,
+      "inputs": [],
+      "name": "total_supply",
+      "output": {
+        "name": "",
+        "type": 20,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read"],
-        },
-      ],
+          "name": "storage",
+          "arguments": [
+            "read"
+          ]
+        }
+      ]
     },
     {
-      inputs: [
+      "inputs": [
         {
-          name: "to",
-          type: 5,
-          typeArguments: null,
+          "name": "to",
+          "type": 5,
+          "typeArguments": null
         },
         {
-          name: "token_id",
-          type: 20,
-          typeArguments: null,
-        },
+          "name": "token_id",
+          "type": 20,
+          "typeArguments": null
+        }
       ],
-      name: "transfer",
-      output: {
-        name: "",
-        type: 0,
-        typeArguments: null,
+      "name": "transfer",
+      "output": {
+        "name": "",
+        "type": 0,
+        "typeArguments": null
       },
-      attributes: [
+      "attributes": [
         {
-          name: "storage",
-          arguments: ["read", "write"],
-        },
-      ],
-    },
+          "name": "storage",
+          "arguments": [
+            "read",
+            "write"
+          ]
+        }
+      ]
+    }
   ],
-  loggedTypes: [
+  "loggedTypes": [
     {
-      logId: 0,
-      loggedType: {
-        name: "",
-        type: 6,
-        typeArguments: [],
-      },
+      "logId": 0,
+      "loggedType": {
+        "name": "",
+        "type": 6,
+        "typeArguments": []
+      }
     },
     {
-      logId: 1,
-      loggedType: {
-        name: "",
-        type: 4,
-        typeArguments: [],
-      },
+      "logId": 1,
+      "loggedType": {
+        "name": "",
+        "type": 4,
+        "typeArguments": []
+      }
     },
     {
-      logId: 2,
-      loggedType: {
-        name: "",
-        type: 13,
-        typeArguments: [],
-      },
+      "logId": 2,
+      "loggedType": {
+        "name": "",
+        "type": 13,
+        "typeArguments": []
+      }
     },
     {
-      logId: 3,
-      loggedType: {
-        name: "",
-        type: 6,
-        typeArguments: [],
-      },
+      "logId": 3,
+      "loggedType": {
+        "name": "",
+        "type": 6,
+        "typeArguments": []
+      }
     },
     {
-      logId: 4,
-      loggedType: {
-        name: "",
-        type: 6,
-        typeArguments: [],
-      },
+      "logId": 4,
+      "loggedType": {
+        "name": "",
+        "type": 6,
+        "typeArguments": []
+      }
     },
     {
-      logId: 5,
-      loggedType: {
-        name: "",
-        type: 9,
-        typeArguments: null,
-      },
+      "logId": 5,
+      "loggedType": {
+        "name": "",
+        "type": 9,
+        "typeArguments": null
+      }
     },
     {
-      logId: 6,
-      loggedType: {
-        name: "",
-        type: 17,
-        typeArguments: [],
-      },
+      "logId": 6,
+      "loggedType": {
+        "name": "",
+        "type": 17,
+        "typeArguments": []
+      }
     },
     {
-      logId: 7,
-      loggedType: {
-        name: "",
-        type: 6,
-        typeArguments: [],
-      },
+      "logId": 7,
+      "loggedType": {
+        "name": "",
+        "type": 6,
+        "typeArguments": []
+      }
     },
     {
-      logId: 8,
-      loggedType: {
-        name: "",
-        type: 6,
-        typeArguments: [],
-      },
+      "logId": 8,
+      "loggedType": {
+        "name": "",
+        "type": 6,
+        "typeArguments": []
+      }
     },
     {
-      logId: 9,
-      loggedType: {
-        name: "",
-        type: 15,
-        typeArguments: [],
-      },
+      "logId": 9,
+      "loggedType": {
+        "name": "",
+        "type": 15,
+        "typeArguments": []
+      }
     },
     {
-      logId: 10,
-      loggedType: {
-        name: "",
-        type: 16,
-        typeArguments: [],
-      },
+      "logId": 10,
+      "loggedType": {
+        "name": "",
+        "type": 16,
+        "typeArguments": []
+      }
     },
     {
-      logId: 11,
-      loggedType: {
-        name: "",
-        type: 6,
-        typeArguments: [],
-      },
+      "logId": 11,
+      "loggedType": {
+        "name": "",
+        "type": 6,
+        "typeArguments": []
+      }
     },
     {
-      logId: 12,
-      loggedType: {
-        name: "",
-        type: 4,
-        typeArguments: [],
-      },
+      "logId": 12,
+      "loggedType": {
+        "name": "",
+        "type": 4,
+        "typeArguments": []
+      }
     },
     {
-      logId: 13,
-      loggedType: {
-        name: "",
-        type: 19,
-        typeArguments: [],
-      },
-    },
+      "logId": 13,
+      "loggedType": {
+        "name": "",
+        "type": 19,
+        "typeArguments": []
+      }
+    }
   ],
-  messagesTypes: [],
-  configurables: [],
-};
+  "messagesTypes": [],
+  "configurables": []
+}
 
 export class NFTAbi__factory {
-  static readonly abi = _abi;
+  static readonly abi = _abi
   static createInterface(): NFTAbiInterface {
-    return new Interface(_abi) as unknown as NFTAbiInterface;
+    return new Interface(_abi) as unknown as NFTAbiInterface
   }
-  static connect(id: string | AbstractAddress, accountOrProvider: Account | Provider): NFTAbi {
-    return new Contract(id, _abi, accountOrProvider) as unknown as NFTAbi;
+  static connect(
+    id: string | AbstractAddress,
+    accountOrProvider: Account | Provider
+  ): NFTAbi {
+    return new Contract(id, _abi, accountOrProvider) as unknown as NFTAbi
   }
 }

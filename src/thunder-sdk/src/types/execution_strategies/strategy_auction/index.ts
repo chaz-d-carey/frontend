@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { StrategyAuctionAbi } from "./StrategyAuctionAbi";
+export type { StrategyAuctionAbi } from './StrategyAuctionAbi';
 
-export { StrategyAuctionAbi__factory } from "./factories/StrategyAuctionAbi__factory";
+export { StrategyAuctionAbi__factory } from './factories/StrategyAuctionAbi__factory';

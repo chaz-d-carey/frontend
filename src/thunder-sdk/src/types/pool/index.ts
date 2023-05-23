@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { PoolAbi } from "./PoolAbi";
+export type { PoolAbi } from './PoolAbi';
 
-export { PoolAbi__factory } from "./factories/PoolAbi__factory";
+export { PoolAbi__factory } from './factories/PoolAbi__factory';

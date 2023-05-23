@@ -9,12 +9,21 @@
   Fuel-Core version: 0.17.3
 */
 
-import type { BigNumberish, BN, BytesLike, Contract, DecodedValue, FunctionFragment, Interface, InvokeFunction } from "fuels";
+import type {
+  BigNumberish,
+  BN,
+  BytesLike,
+  Contract,
+  DecodedValue,
+  FunctionFragment,
+  Interface,
+  InvokeFunction,
+} from 'fuels';
 
 import type { Option, Enum } from "./common";
 
-export type IdentityInput = Enum<{ Address: AddressInput; ContractId: ContractIdInput }>;
-export type IdentityOutput = Enum<{ Address: AddressOutput; ContractId: ContractIdOutput }>;
+export type IdentityInput = Enum<{ Address: AddressInput, ContractId: ContractIdInput }>;
+export type IdentityOutput = Enum<{ Address: AddressOutput, ContractId: ContractIdOutput }>;
 
 export type AddressInput = { value: string };
 export type AddressOutput = AddressInput;
@@ -24,10 +33,10 @@ export type OwnershipRenouncedInput = { previous_owner: IdentityInput };
 export type OwnershipRenouncedOutput = { previous_owner: IdentityOutput };
 export type OwnershipSetInput = { new_owner: IdentityInput };
 export type OwnershipSetOutput = { new_owner: IdentityOutput };
-export type OwnershipTransferredInput = { new_owner: IdentityInput; previous_owner: IdentityInput };
-export type OwnershipTransferredOutput = { new_owner: IdentityOutput; previous_owner: IdentityOutput };
-export type RoyaltyInfoInput = { collection: ContractIdInput; receiver: IdentityInput; fee: BigNumberish };
-export type RoyaltyInfoOutput = { collection: ContractIdOutput; receiver: IdentityOutput; fee: BN };
+export type OwnershipTransferredInput = { new_owner: IdentityInput, previous_owner: IdentityInput };
+export type OwnershipTransferredOutput = { new_owner: IdentityOutput, previous_owner: IdentityOutput };
+export type RoyaltyInfoInput = { collection: ContractIdInput, receiver: IdentityInput, fee: BigNumberish };
+export type RoyaltyInfoOutput = { collection: ContractIdOutput, receiver: IdentityOutput, fee: BN };
 export type RoyaltyRegistryEventInput = { royalty_info: RoyaltyInfoInput };
 export type RoyaltyRegistryEventOutput = { royalty_info: RoyaltyInfoOutput };
 
@@ -43,23 +52,23 @@ interface RoyaltyManagerAbiInterface extends Interface {
     transfer_ownership: FunctionFragment;
   };
 
-  encodeFunctionData(functionFragment: "get_royalty_fee_limit", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "get_royalty_info", values: [ContractIdInput]): Uint8Array;
-  encodeFunctionData(functionFragment: "initialize", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "owner", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "register_royalty_info", values: [ContractIdInput, IdentityInput, BigNumberish]): Uint8Array;
-  encodeFunctionData(functionFragment: "renounce_ownership", values: []): Uint8Array;
-  encodeFunctionData(functionFragment: "set_royalty_fee_limit", values: [BigNumberish]): Uint8Array;
-  encodeFunctionData(functionFragment: "transfer_ownership", values: [IdentityInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_royalty_fee_limit', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'get_royalty_info', values: [ContractIdInput]): Uint8Array;
+  encodeFunctionData(functionFragment: 'initialize', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'owner', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'register_royalty_info', values: [ContractIdInput, IdentityInput, BigNumberish]): Uint8Array;
+  encodeFunctionData(functionFragment: 'renounce_ownership', values: []): Uint8Array;
+  encodeFunctionData(functionFragment: 'set_royalty_fee_limit', values: [BigNumberish]): Uint8Array;
+  encodeFunctionData(functionFragment: 'transfer_ownership', values: [IdentityInput]): Uint8Array;
 
-  decodeFunctionData(functionFragment: "get_royalty_fee_limit", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "get_royalty_info", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "initialize", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "owner", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "register_royalty_info", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "renounce_ownership", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "set_royalty_fee_limit", data: BytesLike): DecodedValue;
-  decodeFunctionData(functionFragment: "transfer_ownership", data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_royalty_fee_limit', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'get_royalty_info', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'initialize', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'owner', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'register_royalty_info', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'renounce_ownership', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'set_royalty_fee_limit', data: BytesLike): DecodedValue;
+  decodeFunctionData(functionFragment: 'transfer_ownership', data: BytesLike): DecodedValue;
 }
 
 export class RoyaltyManagerAbi extends Contract {

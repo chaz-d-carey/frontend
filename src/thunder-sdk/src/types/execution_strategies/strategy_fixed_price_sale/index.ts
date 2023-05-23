@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { StrategyFixedPriceSaleAbi } from "./StrategyFixedPriceSaleAbi";
+export type { StrategyFixedPriceSaleAbi } from './StrategyFixedPriceSaleAbi';
 
-export { StrategyFixedPriceSaleAbi__factory } from "./factories/StrategyFixedPriceSaleAbi__factory";
+export { StrategyFixedPriceSaleAbi__factory } from './factories/StrategyFixedPriceSaleAbi__factory';

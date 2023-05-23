@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { TransferManagerAbi } from "./TransferManagerAbi";
+export type { TransferManagerAbi } from './TransferManagerAbi';
 
-export { TransferManagerAbi__factory } from "./factories/TransferManagerAbi__factory";
+export { TransferManagerAbi__factory } from './factories/TransferManagerAbi__factory';

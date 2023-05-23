@@ -9,6 +9,6 @@
   Fuel-Core version: 0.17.3
 */
 
-export type { ThunderExchangeAbi } from "./ThunderExchangeAbi";
+export type { ThunderExchangeAbi } from './ThunderExchangeAbi';
 
-export { ThunderExchangeAbi__factory } from "./factories/ThunderExchangeAbi__factory";
+export { ThunderExchangeAbi__factory } from './factories/ThunderExchangeAbi__factory';
